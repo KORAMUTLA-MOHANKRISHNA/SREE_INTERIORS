@@ -1,0 +1,512 @@
+/* =========================================
+   RESET & BASE STYLES (GLASSMORPHISM + FULL PALETTE)
+   ========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #4D3A4D;
+  background:
+    radial-gradient(circle at 15% 22%, rgba(213, 156, 197, 0.28), transparent 44%),
+    radial-gradient(circle at 85% 40%, rgba(35, 178, 218, 0.18), transparent 45%),
+    radial-gradient(circle at 50% 85%, rgba(198, 231, 114, 0.2), transparent 50%),
+    #faf6f8;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =========================================
+   FROSTED GLASS HEADER & NAVIGATION
+   ========================================= */
+.site-header {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(213, 156, 197, 0.45);
+  box-shadow: 0 8px 32px rgba(77, 58, 77, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 18px 24px 16px;
+  gap: 14px;
+}
+
+.brand-logo {
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  color: #4D3A4D;
+  text-decoration: none;
+}
+
+.brand-logo span {
+  font-weight: 500;
+  background: linear-gradient(90deg, #BE5CA9, #23B2DA);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.main-nav {
+  width: 100%;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 26px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #3B4A6B;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  padding: 6px 4px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #BE5CA9;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, #BE5CA9, #23B2DA);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* =========================================
+   PAGE BANNER & RATING STRIP
+   ========================================= */
+.page-banner {
+  position: relative;
+  height: 40vh;
+  min-height: 270px;
+  background: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(77, 58, 77, 0.8) 0%, rgba(59, 74, 107, 0.72) 55%, rgba(7, 56, 53, 0.78) 100%);
+}
+
+.banner-content {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 14px;
+  padding: 28px 48px;
+}
+
+.hero-subtitle {
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: #FAFFA3;
+  margin-bottom: 8px;
+}
+
+.banner-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  line-height: 1.2;
+}
+
+.rating-strip {
+  background: linear-gradient(90deg, #073835 0%, #3B4A6B 50%, #4D3A4D 100%);
+  color: #ffffff;
+  padding: 34px 0;
+  border-bottom: 3px solid #66D47E;
+}
+
+.rating-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  gap: 20px;
+}
+
+.rating-box {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+  padding: 18px 16px;
+}
+
+.rating-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.95rem;
+  color: #FAFFA3;
+  margin-bottom: 4px;
+}
+
+.rating-box p {
+  font-size: 0.82rem;
+  letter-spacing: 0.8px;
+  color: #C6E772;
+  text-transform: uppercase;
+}
+
+/* =========================================
+   SECTION & TESTIMONIAL GLASS CARDS
+   ========================================= */
+.section {
+  padding: 84px 0;
+}
+
+.bg-light {
+  background: linear-gradient(180deg, rgba(234, 218, 218, 0.55) 0%, rgba(213, 156, 197, 0.22) 100%);
+  border-top: 1px solid rgba(213, 156, 197, 0.45);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 50px;
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: #23B2DA;
+  background: rgba(35, 178, 218, 0.12);
+  border: 1px solid rgba(35, 178, 218, 0.3);
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.section-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: #4D3A4D;
+  margin-bottom: 14px;
+}
+
+.section-desc {
+  color: #3B4A6B;
+  font-size: 0.98rem;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.testimonial-card {
+  background: rgba(255, 255, 255, 0.74);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-left: 4px solid #BE5CA9;
+  border-radius: 16px;
+  padding: 32px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 12px 30px rgba(77, 58, 77, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  border-left-color: #23B2DA;
+  box-shadow: 0 18px 38px rgba(59, 74, 107, 0.16);
+}
+
+.card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.stars {
+  color: #F1D43A;
+  text-shadow: 0 1px 2px rgba(77, 58, 77, 0.35);
+  font-size: 1.15rem;
+  letter-spacing: 2px;
+}
+
+.service-tag {
+  display: inline-block;
+  align-self: flex-start;
+  background: rgba(35, 178, 218, 0.14);
+  border: 1px solid rgba(35, 178, 218, 0.3);
+  color: #3B4A6B;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+}
+
+.quote {
+  font-size: 0.93rem;
+  color: #4D3A4D;
+  font-style: italic;
+  margin-bottom: 24px;
+  flex-grow: 1;
+}
+
+.client-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(213, 156, 197, 0.45);
+}
+
+.client-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #23B2DA, #3B4A6B);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.client-info h4 {
+  font-size: 0.98rem;
+  color: #4D3A4D;
+}
+
+.client-info span {
+  font-size: 0.8rem;
+  color: #BE5CA9;
+  font-weight: 600;
+}
+
+/* =========================================
+   GLASS REVIEW SUBMISSION FORM
+   ========================================= */
+.form-wrapper {
+  max-width: 780px;
+}
+
+.review-form {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 14px 36px rgba(77, 58, 77, 0.1);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 8px;
+  color: #4D3A4D;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(213, 156, 197, 0.7);
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.92rem;
+  color: #4D3A4D;
+  background: rgba(255, 255, 255, 0.88);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #23B2DA;
+  box-shadow: 0 0 0 3px rgba(35, 178, 218, 0.18);
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #BE5CA9, #F23456);
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(190, 92, 169, 0.32);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(242, 52, 86, 0.42);
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.site-footer {
+  background: linear-gradient(135deg, #4D3A4D 0%, #3B4A6B 55%, #073835 100%);
+  color: #EADADA;
+  padding-top: 64px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 44px;
+}
+
+.footer-logo {
+  color: #ffffff;
+  display: inline-block;
+  margin-bottom: 14px;
+}
+
+.footer-logo span {
+  background: none;
+  -webkit-text-fill-color: #FAFFA3;
+  color: #FAFFA3;
+}
+
+.footer-desc {
+  font-size: 0.9rem;
+  max-width: 340px;
+}
+
+.site-footer h4 {
+  color: #C6E772;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #EADADA;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #66D47E;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(250, 255, 163, 0.18);
+  text-align: center;
+  padding: 20px;
+  font-size: 0.85rem;
+  color: #C6E772;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+@media (max-width: 992px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials-grid,
+  .rating-grid,
+  .form-row,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-content {
+    padding: 24px 24px;
+  }
+
+  .banner-content h1 {
+    font-size: 2.1rem;
+  }
+
+  .nav-list {
+    gap: 16px;
+  }
+}

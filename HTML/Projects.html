@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | SREE Interiors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/CSS/animation.css">
+  <link rel="stylesheet" href="/CSS/Projects.css">
+</head>
+<body>
+
+  <!-- Header & Navigation Bar (Same Across All Pages) -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo">
+        SREE <span>INTERIORS</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="/Index.html" class="nav-link">HOME</a></li>
+          <li><a href="./About.html" class="nav-link">ABOUT US</a></li>
+          <li><a href="./Services.html" class="nav-link">SERVICES</a></li>
+          <li><a href="#" class="nav-link active">PROJECTS</a></li>
+          <li><a href="./Testimonials.html" class="nav-link">TESTIMONIALS</a></li>
+          <li><a href="./Gallery.html" class="nav-link">GALLERY</a></li>
+          <li><a href="./Careers.html" class="nav-link">CAREERS</a></li>
+          <li><a href="./Contact.html" class="nav-link">CONTACT US</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="hero-overlay"></div>
+    <div class="container banner-content">
+      <p class="hero-subtitle">OUR PORTFOLIO</p>
+      <h1>Completed Projects</h1>
+    </div>
+  </section>
+
+  <!-- Projects Portfolio Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FEATURED WORK</span>
+        <h2>Transforming Spaces with Precision</h2>
+        <p class="section-desc">
+          Explore our executed works across residential interiors, ACP &amp; toughened glass facades, 3D signage, MS/SS fabrication, and surveillance installations.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-bar" role="tablist" aria-label="Project Categories">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="interiors">Home Interiors</button>
+        <button class="filter-btn" data-filter="cladding">ACP &amp; Glass</button>
+        <button class="filter-btn" data-filter="fabrication">MS &amp; SS / 3D Letters</button>
+        <button class="filter-btn" data-filter="finishing">Painting &amp; Tiles</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card" data-category="interiors">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Luxury 3BHK Flat Interior Decoration">
+            <span class="project-badge">Flat/House Interiors</span>
+          </div>
+          <div class="project-body">
+            <h3>Lakshmi Residency 3BHK</h3>
+            <p class="project-location">Turnkey Home Interior • Living, Modular Kitchen &amp; False Ceiling</p>
+            <p class="project-summary">Complete contemporary interior execution featuring custom veneer paneling, warm cove lighting, and ergonomic modular cabinetry.</p>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="cladding">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Commercial ACP Cladding and Toughened Glass Facade">
+            <span class="project-badge">ACP &amp; Toughened Glass</span>
+          </div>
+          <div class="project-body">
+            <h3>Sri Venkateswara Commercial Hub</h3>
+            <p class="project-location">Exterior Cladding • ACP Elevation &amp; Structural Glazing</p>
+            <p class="project-summary">Weatherproof matte metallic ACP exterior cladding paired with 12mm toughened glass facade panels for a modern retail complex.</p>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="fabrication">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=80" alt="Illuminated 3D Acrylic and SS Letters Signage">
+            <span class="project-badge">3D Letters Fabrication</span>
+          </div>
+          <div class="project-body">
+            <h3>Aura Gold &amp; Diamonds Showroom</h3>
+            <p class="project-location">Signage Branding • Backlit Acrylic &amp; Brushed SS Letters</p>
+            <p class="project-summary">Precision laser-cut stainless steel 3D channel letters with warm LED halo illumination mounted on a textured ACP fascia.</p>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card" data-category="fabrication">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80" alt="Custom MS Main Gate and SS Balcony Railings">
+            <span class="project-badge">MS &amp; SS Fabrication</span>
+          </div>
+          <div class="project-body">
+            <h3>Greenview Duplex Villa</h3>
+            <p class="project-location">Metalwork • CNC MS Main Gate &amp; SS 304 Staircase Railing</p>
+            <p class="project-summary">Heavy-duty laser-cut mild steel entrance gate with PU coating, paired with mirror-finish stainless steel and glass balcony railings.</p>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card" data-category="finishing">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80" alt="Premium Vitrified Flooring and Designer Wall Painting">
+            <span class="project-badge">Painting &amp; Tiles Works</span>
+          </div>
+          <div class="project-body">
+            <h3>Nandini Enclave Renovation</h3>
+            <p class="project-location">Finishing Works • Italian-Finish Vitrified Tiles &amp; Royal Texture Paint</p>
+            <p class="project-summary">Full-home flooring replacement with large-format vitrified slabs, designer bathroom tiling, and washable emulsion wall finishes.</p>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card" data-category="interiors">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=900&q=80" alt="Smart Home Interiors and CCTV Surveillance Setup">
+            <span class="project-badge">Interiors &amp; Surveillance</span>
+          </div>
+          <div class="project-body">
+            <h3>Horizon Smart Apartment &amp; Retail</h3>
+            <p class="project-location">Security &amp; Interiors • IP CCTV Network &amp; Video Door System</p>
+            <p class="project-summary">Concealed 4K night-vision CCTV surveillance integration with mobile remote monitoring alongside sleek living space woodworks.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Banner -->
+  <section class="cta-section">
+    <div class="container cta-content">
+      <h2>Want to See Your Space Transformed Next?</h2>
+      <p>Contact SREE Interiors for a free site inspection, 3D design consultation, and project estimate.</p>
+      <a href="index.html#contact" class="btn btn-primary">Start Your Project</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand-logo footer-logo">SREE <span>INTERIORS</span></a>
+        <p class="footer-desc">Designing inspiring residential and commercial environments with precision, warmth, and timeless style.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <p>Email: hello@sreeinteriors.com</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SREE Interiors. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Category Filter Script -->
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const selected = btn.getAttribute('data-filter');
+
+        projectCards.forEach(card => {
+          if (selected === 'all' || card.getAttribute('data-category') === selected) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+
+  <script src="/Js/animation.js"></script>
+
+</body>
+</html>
