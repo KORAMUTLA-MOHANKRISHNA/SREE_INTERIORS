@@ -7,26 +7,26 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/CSS/Gallery.css">
-  <link rel="stylesheet" href="/CSS/animation.css">
+  <link rel="stylesheet" href="../CSS/Gallery.css">
+  <link rel="stylesheet" href="../CSS/animation.css">
 </head>
 <body>
 
-  <!-- Header & Navigation Bar (Same Across All Pages) -->
+  <!-- Header & Navigation Bar -->
   <header class="site-header">
     <div class="container header-container">
-      <a href="index.html" class="brand-logo">
+      <a href="../index.html" class="brand-logo">
         SREE <span>INTERIORS</span>
       </a>
 
       <nav class="main-nav" aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li><a href="/Index.html" class="nav-link">HOME</a></li>
+          <li><a href="../index.html" class="nav-link">HOME</a></li>
           <li><a href="./About.html" class="nav-link">ABOUT US</a></li>
           <li><a href="./Services.html" class="nav-link">SERVICES</a></li>
           <li><a href="./Projects.html" class="nav-link">PROJECTS</a></li>
           <li><a href="./Testimonials.html" class="nav-link">TESTIMONIALS</a></li>
-          <li><a href="#" class="nav-link active">GALLERY</a></li>
+          <li><a href="./Gallery.html" class="nav-link active">GALLERY</a></li>
           <li><a href="./Careers.html" class="nav-link">CAREERS</a></li>
           <li><a href="./Contact.html" class="nav-link">CONTACT US</a></li>
         </ul>
@@ -50,7 +50,7 @@
         <span class="section-tag">WORK IN FOCUS</span>
         <h2>Craftsmanship Across Every Detail</h2>
         <p class="section-desc">
-          Browse photos from our completed home interiors, ACP &amp; toughened glass elevations, 3D acrylic/SS signage, MS &amp; SS metalwork, CCTV setups, and painting &amp; tile finishes[cite: 2]. Click any image to view full screen.
+          Browse photos from our completed home interiors, ACP &amp; toughened glass elevations, 3D acrylic/SS signage, MS &amp; SS metalwork, CCTV setups, and painting &amp; tile finishes. Click any image to view full screen.
         </p>
       </div>
 
@@ -155,18 +155,18 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a href="index.html" class="brand-logo footer-logo">SREE <span>INTERIORS</span></a>
+        <a href="../index.html" class="brand-logo footer-logo">SREE <span>INTERIORS</span></a>
         <p class="footer-desc">Designing inspiring residential and commercial environments with precision, warmth, and timeless style.</p>
       </div>
       <div>
         <h4>Quick Links</h4>
         <ul class="footer-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="testimonials.html">Testimonials</a></li>
-          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="./About.html">About Us</a></li>
+          <li><a href="./Services.html">Services</a></li>
+          <li><a href="./Projects.html">Projects</a></li>
+          <li><a href="./Testimonials.html">Testimonials</a></li>
+          <li><a href="./Gallery.html">Gallery</a></li>
         </ul>
       </div>
       <div>
@@ -182,7 +182,6 @@
 
   <!-- Interactive Filter & Lightbox Script -->
   <script>
-    // Category Filter
     const filterBtns = document.querySelectorAll('.filter-btn');
     const galleryItems = document.querySelectorAll('.gallery-item');
 
@@ -202,7 +201,6 @@
       });
     });
 
-    // Lightbox Viewer
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightboxImg');
     const lightboxCaption = document.getElementById('lightboxCaption');
@@ -235,8 +233,7 @@
       if (e.key === 'Escape') closeLightbox();
     });
   </script>
-
-<script src="/Js/animation.js"></script>
+  <script src="../JS/animations.js"></script>
 
 </body>
 </html>
